@@ -1,5 +1,9 @@
 # Auto Reels Video Editor
 
+> 中文用户 / Chinese readers: [点这里查看中文版说明 README.zh-CN.md](./README.zh-CN.md)
+>
+> 如果你只是想快速上手，请先看中文版文档，里面有安装、运行命令和常见参数说明。
+
 One-command local video workflow for creating Reels/TikTok-style talking-head videos.
 
 It can:
@@ -130,4 +134,3 @@ models/                    # local Whisper models, ignored by git
 outputs/                   # generated videos, ignored by git
 work/                      # temporary files, ignored by git
 ```
-
